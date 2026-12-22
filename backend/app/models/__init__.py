@@ -1,0 +1,33 @@
+from .entities import (
+    User,
+    Student,
+    Teacher,
+    Classroom,
+    Subject,
+    ClassSession,
+    Attendance,
+    EngagementRecord,
+    Quiz,
+    QuizResponse,
+    Poll,
+    PollResponse,
+    Notification,
+    Recommendation,
+)
+
+__all__ = [
+    "User",
+    "Student",
+    "Teacher",
+    "Classroom",
+    "Subject",
+    "ClassSession",
+    "Attendance",
+    "EngagementRecord",
+    "Quiz",
+    "QuizResponse",
+    "Poll",
+    "PollResponse",
+    "Notification",
+    "Recommendation",
+]

@@ -1,0 +1,28 @@
+# Core Web & API
+Flask==3.1.0
+Flask-CORS==5.0.1
+Flask-SQLAlchemy==3.1.1
+SQLAlchemy==2.0.38
+PyJWT==2.10.1
+Werkzeug==3.1.3
+python-dotenv==1.0.1
+gunicorn==23.0.0
+
+# Database (PostgreSQL support for production)
+psycopg2-binary==2.9.10
+
+# Data Analysis & AI
+numpy>=2.0.0,<3.0.0
+pandas>=2.2.0,<3.0.0
+scikit-learn>=1.5.0,<2.0.0
+
+# Vision Module (Optional camera-based face detection)
+opencv-python-headless>=4.10.0,<5.0.0
+
+# QR Code & Reports
+qrcode[pil]>=8.0
+Pillow>=10.4.0
+reportlab>=4.2.5
+
+# Testing
+pytest>=8.3.0
